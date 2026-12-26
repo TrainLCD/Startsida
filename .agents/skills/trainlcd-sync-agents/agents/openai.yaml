@@ -1,0 +1,3 @@
+interface:
+  display_name: "TrainLCD の共通指示を同期"
+  short_description: "Startsida の共通指示を各リポジトリで確認し、更新 PR を提出します"

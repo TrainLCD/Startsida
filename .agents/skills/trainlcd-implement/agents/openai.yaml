@@ -1,0 +1,3 @@
+interface:
+  display_name: "TrainLCD の横断設計・実装"
+  short_description: "データの流れを調べ、必要なリポジトリで設計・実装・連携検証を行います"

@@ -1,0 +1,57 @@
+# Startsida
+
+TrainLCD のプロジェクトを横断して、仕様を調べ、Issue を起票し、実装を始めるためのリポジトリです。設計の経緯やプロジェクト間の関係をここで共有し、コードはそれぞれのリポジトリで変更します。
+
+**設計・起票・実装の前に、既存の構造と設計意図を調べます。** 要望に直接関係する箇所だけを読んで作り始めることは禁止です。[調査の完了条件](docs/workflow.md#調査の完了条件)は各スキルに共通です。
+
+| やりたいこと | 最初に読むもの |
+| --- | --- |
+| どこに相談・起票するか決める | [プロジェクト一覧と移行先](docs/repositories.md) |
+| 変更がどこまで届くか調べる | [データの流れと検証箇所](docs/architecture.md) |
+| 複数のプロジェクトにまたがる変更を設計する | [設計メモと進め方](docs/workflow.md) |
+| 起票や実装を Codex に依頼する | [起票スキル](.agents/skills/trainlcd-issue/SKILL.md) ・ [設計・実装スキル](.agents/skills/trainlcd-implement/SKILL.md) |
+| 共通の `AGENTS.md` 更新を各リポジトリに反映する | [同期スキル](.agents/skills/trainlcd-sync-agents/SKILL.md) ・ [スクリプトの使い方](docs/sync-agents.md) |
+
+## Startsida から依頼する
+
+このディレクトリを Codex で開きます。リポジトリ名が分からない場合は、使った画面や操作、期待する結果から説明できます。
+
+```text
+$trainlcd-issue 駅の近くでバス路線が一覧に出ないという報告です。
+既存 Issue、API の検索結果、アプリの表示条件を調べて、起票案まで作ってください。
+```
+
+```text
+$trainlcd-implement 乗車履歴で停車時間を確認したいです。
+今ある計測値から分かる範囲と、追加の計測が必要な範囲を分けて設計してください。
+```
+
+```text
+$trainlcd-implement 次の Issue の完了条件に沿って実装・テストしてください。
+対象は TrainLCD/<リポジトリ名>#<番号> です。PR はまだ作成しません。
+```
+
+```text
+$trainlcd-sync-agents Startsida の AGENTS.md の共通部分を更新しました。
+Org 全体の差分を確認し、レビューした変更を各リポジトリに PR で提出してください。
+```
+
+## 手元で作業する
+
+調査には GitHub 上のソースも使えます。編集する場合は既存の作業ディレクトリを確認し、手元にない対象だけを取得します。次は GitHub CLI で2件を取得する例です。
+
+```sh
+mkdir -p repos
+gh repo clone TrainLCD/StationAPI repos/StationAPI
+gh repo clone TrainLCD/MobileApp repos/MobileApp
+git -C repos/StationAPI status --short --branch
+git -C repos/MobileApp status --short --branch
+```
+
+`repos/` 以下は独立した Git リポジトリです。Startsida の `git status` には変更が出ません。ブランチの作成、テスト、差分確認は各リポジトリで行います。環境設定は各 README と `AGENTS.md` を参照してください。
+
+Startsida は公開されています。非公開プロジェクトは[権限に応じた一覧](docs/repositories.md#最新の一覧を取得する)から調べます。手元の作業メモには Git の追跡対象外の `.local/` を使えます。認証情報や利用者の生データはメモにも残さないでください。
+
+## ライセンス
+
+Startsida は [MIT ライセンス](LICENSE) で公開しています。

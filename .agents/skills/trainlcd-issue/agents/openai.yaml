@@ -1,0 +1,3 @@
+interface:
+  display_name: "TrainLCD の起票"
+  short_description: "関連プロジェクトと既存 Issue を調査し、起票先を選んで下書き・起票します"

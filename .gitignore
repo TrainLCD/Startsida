@@ -1,0 +1,4 @@
+# Independent TrainLCD checkouts and local working notes
+/repos/
+/.local/
+__pycache__/
