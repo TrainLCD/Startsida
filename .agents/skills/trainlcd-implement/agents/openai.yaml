@@ -1,3 +1,3 @@
 interface:
-  display_name: "TrainLCD の横断設計・実装"
-  short_description: "データの流れを調べ、設計・実装・連携検証から PR 作成まで進めます"
+  display_name: "TrainLCD の実装・修正"
+  short_description: "依頼された機能追加や不具合修正を調査・実装し、検証と PR 作成まで進めます"

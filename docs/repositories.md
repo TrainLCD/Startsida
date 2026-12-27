@@ -36,7 +36,7 @@ gh api --paginate 'orgs/TrainLCD/repos?type=all&per_page=100' \
 | [DataManager](https://github.com/TrainLCD/DataManager) | main | データ管理用デスクトップアプリの雛形。`src/main.rs`、`Dioxus.toml` | `cargo check`、対象の画面確認 |
 | [csv-autofixer](https://github.com/TrainLCD/csv-autofixer) | main | 駅名ローマ字の誤記検出・レビュー・修正。`detect_typos.py` など | サンプル CSV で差分を確認。外部 API の呼び出しに注意 |
 | [discuss](https://github.com/TrainLCD/discuss) | main | 作品や利用例の共有 | README と投稿先の確認 |
-| [Startsida](https://github.com/TrainLCD/Startsida) | main | 横断設計、プロジェクト一覧、起票・実装スキル | [作業指針](../AGENTS.md) |
+| [Startsida](https://github.com/TrainLCD/Startsida) | main | 横断設計、プロジェクト一覧、調査・起票・実装スキル | [作業指針](../AGENTS.md) |
 
 ## アーカイブ一覧
 

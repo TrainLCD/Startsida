@@ -1,0 +1,3 @@
+interface:
+  display_name: "TrainLCD の調査・設計"
+  short_description: "仕様や不具合を調べ、変更を加えずに調査結果や設計案、検証結果を報告します"
