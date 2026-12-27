@@ -9,21 +9,32 @@ TrainLCD のプロジェクトを横断して、仕様を調べ、Issue を起�
 | どこに相談・起票するか決める | [プロジェクト一覧と移行先](docs/repositories.md) |
 | 変更がどこまで届くか調べる | [データの流れと検証箇所](docs/architecture.md) |
 | 複数のプロジェクトにまたがる変更を設計する | [設計メモと進め方](docs/workflow.md) |
-| 起票や実装を Codex に依頼する | [起票スキル](.agents/skills/trainlcd-issue/SKILL.md) ・ [設計・実装スキル](.agents/skills/trainlcd-implement/SKILL.md) |
+| 原因や仕様を調べる、設計案や検証結果を得る | [調査・設計スキル](.agents/skills/trainlcd-investigate/SKILL.md) |
+| 既存 Issue を探す、下書きや起票を依頼する | [起票スキル](.agents/skills/trainlcd-issue/SKILL.md) |
+| 機能追加や修正を依頼する | [実装・修正スキル](.agents/skills/trainlcd-implement/SKILL.md) |
 | 共通の `AGENTS.md` 更新を各リポジトリに反映する | [同期スキル](.agents/skills/trainlcd-sync-agents/SKILL.md) ・ [スクリプトの使い方](docs/sync-agents.md) |
 
 ## Startsida から依頼する
 
 このディレクトリを Codex で開きます。リポジトリ名が分からない場合は、使った画面や操作、期待する結果から説明できます。
 
+調査・設計・検証だけの依頼は、結果の報告で終了します。修正が必要と分かっても、コードの変更や Issue・PR の作成は行いません。
+
 ```text
-$trainlcd-issue 駅の近くでバス路線が一覧に出ないという報告です。
-既存 Issue、API の検索結果、アプリの表示条件を調べて、起票案まで作ってください。
+$trainlcd-investigate 駅の近くでバス路線が一覧に出ません。
+API の検索結果とアプリの表示条件を調べて、修正が必要か教えてください。
 ```
 
 ```text
-$trainlcd-implement 乗車履歴で停車時間を確認したいです。
+$trainlcd-investigate 乗車履歴で停車時間を確認したいです。
 今ある計測値から分かる範囲と、追加の計測が必要な範囲を分けて設計してください。
+```
+
+Issue の下書きや起票を依頼する場合は、どこまで進めるか指定します。
+
+```text
+$trainlcd-issue 駅の近くでバス路線が一覧に出ないという報告です。
+既存 Issue、API の検索結果、アプリの表示条件を調べて、起票案まで作ってください。
 ```
 
 次のように実装を依頼すると、検証、コミット、push、PR 作成まで進みます。マージやデプロイは含みません。
