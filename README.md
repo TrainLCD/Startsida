@@ -32,13 +32,6 @@ $trainlcd-implement 乗車履歴で停車時間を確認したいです。
 $trainlcd-implement TrainLCD/<リポジトリ名>#<番号> の完了条件に沿って実装してください。
 ```
 
-起票や push、PR 作成をせずに手元で確認したい場合は、作業範囲を指定できます。
-
-```text
-$trainlcd-implement TrainLCD/<リポジトリ名>#<番号> を実装・テストしてください。
-PR はまだ作成しません。
-```
-
 ```text
 $trainlcd-sync-agents Startsida の AGENTS.md の共通部分を更新しました。
 Org 全体の差分を確認し、レビューした変更を各リポジトリに PR で提出してください。

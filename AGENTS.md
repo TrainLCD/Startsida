@@ -24,7 +24,7 @@ Issue や PR の Assignee は、利用者や対象リポジトリから別の指
 - 上記の共通部分を同期するときは [trainlcd-sync-agents](.agents/skills/trainlcd-sync-agents/SKILL.md) を使います。マーカー内は配布先だけでも読める内容に保ちます。Startsida 固有の手順や相対リンクはマーカーの外に置きます。
 - [調査の完了条件](docs/workflow.md#調査の完了条件)に沿って調査結果を確認します。
 - 日本語で回答し、公開する説明文は敬体で書きます。利用者が指定した言語やタイトルを優先します。
-- Issue の調査・下書き・起票には [trainlcd-issue](.agents/skills/trainlcd-issue/SKILL.md)、設計・実装・検証には [trainlcd-implement](.agents/skills/trainlcd-implement/SKILL.md) を使います。実装・修正の依頼は原則として PR 作成まで進め、作業範囲の指定があれば優先します。
+- Issue の調査・下書き・起票には [trainlcd-issue](.agents/skills/trainlcd-issue/SKILL.md)、設計・実装・検証には [trainlcd-implement](.agents/skills/trainlcd-implement/SKILL.md) を使います。実装・修正の依頼では PR 作成まで進めます。
 - [プロジェクト一覧](docs/repositories.md)と[データの流れ](docs/architecture.md)から調査先を絞ります。未掲載のリポジトリも対象です。GitHub で所有者・公開範囲・アーカイブ状態・対象ブランチを確認してください。
 - 対象リポジトリのルートと変更箇所に適用される `AGENTS.md`、貢献ガイド、テンプレート、CI を読み、そのリポジトリの手順に従います。
 - 既存の作業ツリーと未コミットの変更を保護します。`repos/` は任意の配置先です。別のリポジトリを Startsida の追跡対象やサブモジュールにせず、Git 操作には対象パス、GitHub 操作には `TrainLCD/<repo>` を明示します。
