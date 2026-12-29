@@ -57,6 +57,12 @@ MobileApp の [音声リクエスト](https://github.com/TrainLCD/MobileApp/blob
 - [ReviewTriage](https://github.com/TrainLCD/ReviewTriage) はストアレビューを起点に調査・起票します。フォームの経路とは独立しています。同じ症状で既に Issue がないかを検索します。
 - [DecisionRAG](https://github.com/TrainLCD/DecisionRAG/blob/main/AGENTS.md) で過去の判断を探した場合は、引用先の Issue・PR・コードで確かめます。公開検索と認証が必要な検索の境界を保ちます。
 
+## 技術ブログ
+
+[TechNotes の記事](https://github.com/TrainLCD/TechNotes/tree/main/content/posts)は Markdown で管理します。[ビルド処理](https://github.com/TrainLCD/TechNotes/blob/main/scripts/build.js)が記事の先頭にある YAML を検証し、一覧と記事ページを `dist/` に生成します。記事の追加を依頼されたら、[執筆手順](https://github.com/TrainLCD/TechNotes/blob/main/README.md#記事を追加する)に沿って作成し、`npm test` で検索、タグ、記事表示、オフラインでの再読を確認します。
+
+[公開ワークフロー](https://github.com/TrainLCD/TechNotes/blob/main/.github/workflows/deploy.yml)は `main` 宛ての PR でテストとデプロイのドライランを行います。`main` への push 後は、検証に成功し、そのコミットが引き続きブランチの先頭なら [tech.trainlcd.app](https://tech.trainlcd.app/) に公開します。**未来日を指定した記事も公開対象です。** 下書きのまま `main` にマージしないでください。
+
 ## 公開コードと非公開プロジェクトの境界
 
 [権限に応じた一覧](repositories.md#最新の一覧を取得する)で担当先を確認します。非公開側で検証が必要な場合は、その手順と結果を同じ公開範囲で管理します。

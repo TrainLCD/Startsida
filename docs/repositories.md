@@ -1,6 +1,6 @@
 # プロジェクト一覧
 
-2026-12-26 に [TrainLCD](https://github.com/orgs/TrainLCD/repositories) の公開リポジトリを確認しました。既定ブランチは調査の入口です。実装時は対象の `AGENTS.md` と実際の開発ブランチを確認してください。
+2026-12-29 に [TrainLCD](https://github.com/orgs/TrainLCD/repositories) の公開リポジトリを確認しました。既定ブランチは調査の入口です。実装時は対象の `AGENTS.md` と実際の開発ブランチを確認してください。
 
 ## 最新の一覧を取得する
 
@@ -23,6 +23,7 @@ gh api --paginate 'orgs/TrainLCD/repos?type=all&per_page=100' \
 | [StationAPI](https://github.com/TrainLCD/StationAPI) | dev | 鉄道 CSV、バス GTFS、停車パターン、経路検索、GraphQL。[データと API](https://github.com/TrainLCD/StationAPI/blob/dev/docs/graphql-and-data.md) | `make test`、データは `cargo run -p data_validator`、スキーマは起動後に `make schema` |
 | [Functions](https://github.com/TrainLCD/Functions) | dev | アプリ向け Worker。認証、音声合成、フィードバック、エージェント。`src/index.ts` から各処理へ | `npm run typecheck && npm run lint && npm test` |
 | [Website](https://github.com/TrainLCD/Website) | dev | 公式サイト、障害情報、問い合わせフォーム。`apps/lp`、`apps/status`、`apps/questionnaire` | `npm run lint`、`apps/status` と `apps/questionnaire` で各 `npm test` |
+| [TechNotes](https://github.com/TrainLCD/TechNotes) | main | [技術ブログ](https://tech.trainlcd.app/)の記事（`content/posts/`）、静的サイトの生成と[公開手順](architecture.md#技術ブログ) | `npm ci` 後に `npm test`、公開設定は `npm run deploy:check` |
 | [THQ](https://github.com/TrainLCD/THQ) | main | 走行・操作ログ、履歴、集計。Rust サーバーと `worker/` | [CI の DB・Worker 比較手順](https://github.com/TrainLCD/THQ/blob/main/.github/workflows/test.yml)、`cargo test` |
 | [Theia](https://github.com/TrainLCD/Theia) | master | THQ の観測画面。履歴とリアルタイム表示。`server/api/` と `src/` | `vp install` 後に `vp check`、`vp test` |
 | [DecisionRAG](https://github.com/TrainLCD/DecisionRAG) | main | Issue・PR・文書の検索と根拠付き回答。`backend/`、`rust/`、`src/` | [CI](https://github.com/TrainLCD/DecisionRAG/blob/main/.github/workflows/ci.yml) の Rust・WASM・ブラウザテスト |

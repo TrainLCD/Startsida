@@ -43,6 +43,8 @@ $trainlcd-issue 駅の近くでバス路線が一覧に出ないという報告�
 $trainlcd-implement TrainLCD/<リポジトリ名>#<番号> の完了条件に沿って実装してください。
 ```
 
+新しい技術的な取り組みを実装した場合は、完了報告で仮題と読者に伝えたいポイントを添えて、[TechNotes](docs/architecture.md#技術ブログ) への記事化を提案します。記事の執筆や記事追加の PR 作成は、依頼があった場合に限ります。
+
 ```text
 $trainlcd-sync-agents Startsida の AGENTS.md の共通部分を更新しました。
 Org 全体の差分を確認し、レビューした変更を各リポジトリに PR で提出してください。
