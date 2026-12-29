@@ -23,6 +23,7 @@ Issue や PR の Assignee は、利用者や対象リポジトリから別の指
 
 - 上記の共通部分を同期するときは [trainlcd-sync-agents](.agents/skills/trainlcd-sync-agents/SKILL.md) を使います。マーカー内は配布先だけでも読める内容に保ちます。Startsida 固有の手順や相対リンクはマーカーの外に置きます。
 - [調査の完了条件](docs/workflow.md#調査の完了条件)に沿って調査結果を確認します。
+- 実装前に、番号の指定がなくても[既存 Issue の条件と作業順](docs/workflow.md#既存-issue-の条件と作業順)を確認します。親 Issue を含め、前提条件の達成を確認できない変更は保留します。
 - 日本語で回答し、公開する説明文は敬体で書きます。利用者が指定した言語やタイトルを優先します。
 - 原因調査、仕様確認、設計案の作成、検証だけの依頼には [trainlcd-investigate](.agents/skills/trainlcd-investigate/SKILL.md) を使います。修正が必要と分かっても、調査結果の報告で終了します。
 - 既存 Issue の検索・重複調査、下書き・起票・改訂には [trainlcd-issue](.agents/skills/trainlcd-issue/SKILL.md) を使います。
