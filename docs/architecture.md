@@ -61,6 +61,8 @@ MobileApp の [音声リクエスト](https://github.com/TrainLCD/MobileApp/blob
 
 [TechNotes の記事](https://github.com/TrainLCD/TechNotes/tree/main/content/posts)は Markdown で管理します。[ビルド処理](https://github.com/TrainLCD/TechNotes/blob/main/scripts/build.js)が記事の先頭にある YAML を検証し、一覧と記事ページを `dist/` に生成します。記事の追加を依頼されたら、[執筆手順](https://github.com/TrainLCD/TechNotes/blob/main/README.md#記事を追加する)に沿って作成し、`npm test` で検索、タグ、記事表示、オフラインでの再読を確認します。
 
+Startsida から記事を追加するときは、[記事追加時の例外](../.agents/skills/trainlcd-implement/SKILL.md#technotes-の記事追加時の例外)に従い、人間が原稿を確認して PR 作成を明示的に依頼するまで、push と PR の作成・更新を保留します。
+
 [公開ワークフロー](https://github.com/TrainLCD/TechNotes/blob/main/.github/workflows/deploy.yml)は `main` 宛ての PR でテストとデプロイのドライランを行います。`main` への push 後は、検証に成功し、そのコミットが引き続きブランチの先頭なら [tech.trainlcd.app](https://tech.trainlcd.app/) に公開します。**未来日を指定した記事も公開対象です。** 下書きのまま `main` にマージしないでください。
 
 ## 公開コードと非公開プロジェクトの境界
