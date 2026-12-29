@@ -43,7 +43,13 @@ $trainlcd-issue 駅の近くでバス路線が一覧に出ないという報告�
 $trainlcd-implement TrainLCD/<リポジトリ名>#<番号> の完了条件に沿って実装してください。
 ```
 
-新しい技術的な取り組みを実装した場合は、完了報告で仮題と読者に伝えたいポイントを添えて、[TechNotes](docs/architecture.md#技術ブログ) への記事化を提案します。記事の執筆や記事追加の PR 作成は、依頼があった場合に限ります。
+新しい技術的な取り組みを実装した場合は、完了報告で仮題と読者に伝えたいポイントを添えて、[TechNotes](docs/architecture.md#技術ブログ) への記事化を提案します。記事の執筆には別途依頼が必要です。
+
+**[TechNotes の記事追加](.agents/skills/trainlcd-implement/SKILL.md#technotes-の記事追加時の例外)は例外です。** 次のように PR 作成まで依頼しても、ローカルで原稿を作成・検証し、ファイルパスと検証結果をお知らせしたところで止まります。原稿を確認し、「この内容で PR を作成してください」と伝えると、push と PR 作成に進みます。
+
+```text
+$trainlcd-implement 今回の実装について TechNotes に記事を追加し、PR を作成してください。
+```
 
 ```text
 $trainlcd-sync-agents Startsida の AGENTS.md の共通部分を更新しました。

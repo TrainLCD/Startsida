@@ -1,3 +1,3 @@
 interface:
   display_name: "TrainLCD の実装・修正"
-  short_description: "依頼された機能追加や不具合修正を調査・実装し、検証と PR 作成まで進めます"
+  short_description: "実装・検証から PR 作成まで進めます。TechNotes の記事追加は人間の確認を待ちます"

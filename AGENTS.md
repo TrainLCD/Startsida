@@ -26,7 +26,7 @@ Issue や PR の Assignee は、利用者や対象リポジトリから別の指
 - 日本語で回答し、公開する説明文は敬体で書きます。利用者が指定した言語やタイトルを優先します。
 - 原因調査、仕様確認、設計案の作成、検証だけの依頼には [trainlcd-investigate](.agents/skills/trainlcd-investigate/SKILL.md) を使います。修正が必要と分かっても、調査結果の報告で終了します。
 - 既存 Issue の検索・重複調査、下書き・起票・改訂には [trainlcd-issue](.agents/skills/trainlcd-issue/SKILL.md) を使います。
-- 実装・修正を依頼された場合に限り [trainlcd-implement](.agents/skills/trainlcd-implement/SKILL.md) を使い、変更したリポジトリで PR 作成まで進めます。
+- 実装・修正を依頼された場合に限り [trainlcd-implement](.agents/skills/trainlcd-implement/SKILL.md) を使い、変更したリポジトリで PR 作成まで進めます。ただし、[TechNotes の記事追加](.agents/skills/trainlcd-implement/SKILL.md#technotes-の記事追加時の例外)では、人間が原稿を確認して PR 作成を明示的に依頼するまで、push と PR の作成・更新を保留します。
 - 新しい技術的な取り組みを実装した場合は、完了報告で [TechNotes](docs/architecture.md#技術ブログ) への記事化を提案します。記事の作成には別途依頼が必要です。
 - [プロジェクト一覧](docs/repositories.md)と[データの流れ](docs/architecture.md)から調査先を絞ります。未掲載のリポジトリも対象です。GitHub で所有者・公開範囲・アーカイブ状態・対象ブランチを確認してください。
 - 対象リポジトリのルートと変更箇所に適用される `AGENTS.md`、貢献ガイド、テンプレート、CI を読み、そのリポジトリの手順に従います。
