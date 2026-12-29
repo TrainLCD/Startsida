@@ -73,6 +73,17 @@
 
 テンプレートがない場合は、課題を短く表すタイトルと、目的・現状と根拠・対応範囲・完了条件を記載します。不具合は再現条件を、横断変更は依存関係を加えます。担当者は対象の規則を確認します。たとえば上記2件のフォームは `TinyKitten` を指定しています。
 
+## ブランチの命名規則
+
+Startsida の作業ブランチは `種類/変更内容` の形式にします。個人名は付けず、変更内容は英小文字と数字を使い、単語をハイフンで区切ります。
+
+- 機能追加の例は `feature/add-investigation-skill` です。
+- 不具合修正の例は `fix/skip-duplicate-pr` です。
+- 文書の更新の例は `docs/update-setup-guide` です。
+- 運用や設定の変更の例は `chore/update-codeowners` です。
+
+自動作成された作業ブランチも初回 push 前に名前を確認し、規則に合わなければ `git branch -m <新しい名前>` で変更します。公開済みのブランチはそのまま使います。ほかのリポジトリでは各リポジトリの規約を優先し、指定がなければこの規則を使います。
+
 ## 実装とリリース順
 
 - [MobileApp](https://github.com/TrainLCD/MobileApp/blob/dev/AGENTS.md)、[StationAPI](https://github.com/TrainLCD/StationAPI/blob/dev/AGENTS.md)、[Functions](https://github.com/TrainLCD/Functions/blob/dev/AGENTS.md) の通常作業は最新の `origin/dev` を起点にします。ブランチ名やコミット前の確認事項は各ガイドに従います。別のリポジトリでは実際のブランチと CI の起動条件を確認します。
