@@ -23,10 +23,10 @@ Issue や PR の Assignee は、利用者や対象リポジトリから別の指
 
 - 上記の共通部分を同期するときは [trainlcd-sync-agents](.agents/skills/trainlcd-sync-agents/SKILL.md) を使います。マーカー内は配布先だけでも読める内容に保ちます。Startsida 固有の手順や相対リンクはマーカーの外に置きます。
 - [調査の完了条件](docs/workflow.md#調査の完了条件)に沿って調査結果を確認します。
-- 実装前に、番号の指定がなくても[既存 Issue の条件と作業順](docs/workflow.md#既存-issue-の条件と作業順)を確認します。親 Issue を含め、前提条件の達成を確認できない変更は保留します。
+- 調査の回答前と実装前に、番号の指定がなくても[既存 Issue の条件と作業順](docs/workflow.md#既存-issue-の条件と作業順)を確認します。親 Issue を含め、前提条件の達成を確認できない変更は保留します。
 - 日本語で回答し、公開する説明文は敬体で書きます。利用者が指定した言語やタイトルを優先します。
-- 原因調査、仕様確認、設計案の作成、検証だけの依頼には [trainlcd-investigate](.agents/skills/trainlcd-investigate/SKILL.md) を使います。修正が必要と分かっても、調査結果の報告で終了します。
-- 既存 Issue の検索・重複調査、下書き・起票・改訂には [trainlcd-issue](.agents/skills/trainlcd-issue/SKILL.md) を使います。
+- 原因調査、仕様確認、設計案の作成、検証、残件や移行の可否の確認には [trainlcd-investigate](.agents/skills/trainlcd-investigate/SKILL.md) を使います。調査だけの依頼は、修正が必要と分かっても報告で終了します。
+- 既存 Issue の検索・重複調査が目的の依頼や、下書き・起票・改訂には [trainlcd-issue](.agents/skills/trainlcd-issue/SKILL.md) を使います。
 - 実装・修正を依頼された場合に限り [trainlcd-implement](.agents/skills/trainlcd-implement/SKILL.md) を使い、変更したリポジトリで PR 作成まで進めます。ただし、[TechNotes の記事追加](.agents/skills/trainlcd-implement/SKILL.md#technotes-の記事追加時の例外)では、人間が原稿を確認して PR 作成を明示的に依頼するまで、push と PR の作成・更新を保留します。
 - 新しい技術的な取り組みを実装した場合は、完了報告で [TechNotes](docs/architecture.md#技術ブログ) への記事化を提案します。記事の作成には別途依頼が必要です。
 - [プロジェクト一覧](docs/repositories.md)と[データの流れ](docs/architecture.md)から調査先を絞ります。未掲載のリポジトリも対象です。GitHub で所有者・公開範囲・アーカイブ状態・対象ブランチを確認してください。
