@@ -9,7 +9,7 @@ TrainLCD のプロジェクトを横断して、仕様を調べ、Issue を起�
 | どこに相談・起票するか決める | [プロジェクト一覧と移行先](docs/repositories.md) |
 | 変更がどこまで届くか調べる | [データの流れと検証箇所](docs/architecture.md) |
 | 複数のプロジェクトにまたがる変更を設計する | [設計メモと進め方](docs/workflow.md) |
-| 原因や仕様を調べる、設計案や検証結果を得る | [調査・設計スキル](.agents/skills/trainlcd-investigate/SKILL.md) |
+| 原因・仕様・残件を調べる、設計案や検証結果を得る | [調査・設計スキル](.agents/skills/trainlcd-investigate/SKILL.md) |
 | 既存 Issue を探す、下書きや起票を依頼する | [起票スキル](.agents/skills/trainlcd-issue/SKILL.md) |
 | 機能追加や修正を依頼する | [実装・修正スキル](.agents/skills/trainlcd-implement/SKILL.md) |
 | 共通の `AGENTS.md` 更新を各リポジトリに反映する | [同期スキル](.agents/skills/trainlcd-sync-agents/SKILL.md) ・ [スクリプトの使い方](docs/sync-agents.md) |
@@ -18,7 +18,11 @@ TrainLCD のプロジェクトを横断して、仕様を調べ、Issue を起�
 
 このディレクトリを Codex で開きます。リポジトリ名が分からない場合は、使った画面や操作、期待する結果から説明できます。
 
-調査・設計・検証だけの依頼は、結果の報告で終了します。修正が必要と分かっても、コードの変更や Issue・PR の作成は行いません。
+調査・設計・検証だけの依頼でも、回答前に[既存 Issue の条件と作業順](docs/workflow.md#既存-issue-の条件と作業順)を確認します。Issue 番号の指定は不要です。該当する Issue と根拠を示して報告し、コードの変更や Issue・PR の作成は行いません。
+
+```text
+$trainlcd-investigate 乗車判定を Rust に一本化するうえで、残っている懸念はありますか？
+```
 
 ```text
 $trainlcd-investigate 駅の近くでバス路線が一覧に出ません。
