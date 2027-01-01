@@ -49,7 +49,7 @@ $trainlcd-implement TrainLCD/<リポジトリ名>#<番号> の完了条件に沿
 
 新しい技術的な取り組みを実装した場合は、完了報告で仮題と読者に伝えたいポイントを添えて、[TechNotes](docs/architecture.md#技術ブログ) への記事化を提案します。記事の執筆には別途依頼が必要です。
 
-TechNotes の初稿・修正版をお渡しする前に、[執筆と推敲の手順](.agents/skills/trainlcd-implement/SKILL.md#technotes-の執筆と推敲)に沿って原稿全体を読み直します。一か所でも指摘があれば、ほかの節や図表にある同様の問題もまとめて直します。
+記事の執筆や修正には、[TechNotes 側の手順](https://github.com/TrainLCD/TechNotes/blob/main/README.md#記事を追加する)を使います。一か所の修正でも原稿全体を読み直し、ほかの節や図表に同じ問題があればまとめて直します。
 
 **[TechNotes の記事追加](.agents/skills/trainlcd-implement/SKILL.md#technotes-の記事追加時の例外)は例外です。** 次のように PR 作成まで依頼しても、ローカルで原稿を作成・検証し、ファイルパスと検証結果をお知らせしたところで止まります。原稿を確認し、「この内容で PR を作成してください」と伝えると、push と PR 作成に進みます。
 
